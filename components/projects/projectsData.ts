@@ -1,6 +1,57 @@
 export const projects = [
   {
     id: 1,
+    title: "DriveBack",
+    subtitle: "On-Demand Vehicle Pickup, Drop-off & Return Platform",
+    description:
+      "A vehicle mobility platform that connects customers with drivers for vehicle pickup, drop-off, and return services. Features customer and driver mobile applications, an operations dashboard, and simulated payment workflows in a staging environment.",
+    tech: [
+      "Expo",
+      "React Native",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+    ],
+    live: "https://driveback-admin-staging.netlify.app/",
+    github: "https://github.com/Jadav-Ruthwik/DriveBack",
+    featured: true,
+  },
+
+  {
+    id: 2,
+    title: "DocHealth AI",
+    subtitle: "AI-Powered Medical Report Analysis Platform",
+    description:
+      "An intelligent healthcare platform that extracts medical data from uploaded laboratory reports using OCR, identifies test results, compares values against reference ranges, and presents structured health insights through an interactive interface.",
+    tech: [
+      "React",
+      "JavaScript",
+      "Python",
+      "FastAPI",
+      "Tesseract OCR",
+      "SQLite",
+      "Tailwind CSS",
+    ],
+    live: "https://dochealthai.vercel.app/",
+    github: "https://github.com/Jadav-Ruthwik/DocHealth-AI",
+    featured: true,
+  },
+
+  {
+    id: 3,
+    title: "TITAN LIFTS",
+    subtitle: "Elevator Solutions & Corporate Business Website",
+    description:
+      "A modern, responsive business website showcasing elevator products, installation services, and vertical transportation solutions, with a professional interface focused on safety, innovation, reliability, and customer engagement.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    live: "https://titanlifts.vercel.app/",
+    github: "https://github.com/Jadav-Ruthwik/titan-lifts-website",
+    featured: false,
+  },
+
+  {
+    id: 4,
     title: "PlayPower Airbnb Clone",
     subtitle: "Airbnb-Style Property Booking Platform",
     description:
@@ -12,7 +63,7 @@ export const projects = [
   },
 
   {
-    id: 2,
+    id: 5,
     title: "AI Image Quality Analyzer",
     subtitle: "AI-Powered Image Quality & Defect Detection",
     description:
@@ -32,7 +83,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 6,
     title: "TechCareer",
     subtitle: "Graph-Based Career Intelligence Platform",
     description:
@@ -52,7 +103,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 7,
     title: "Resolve",
     subtitle: "Digital Store Support Platform",
     description:
@@ -72,7 +123,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 8,
     title: "AI CRM CSV Importer",
     subtitle: "AI-Powered CRM Data Import Tool",
     description:
@@ -92,20 +143,17 @@ export const projects = [
   },
 
   {
-    id: 6,
+    id: 9,
     title: "SmartRent",
     subtitle: "AI-Powered House Rental Platform",
     description:
       "A full-stack rental platform featuring AI-powered property recommendations, an intelligent chatbot, and fraud-aware listings for a smarter renting experience.",
     tech: ["Next.js", "React", "Supabase", "Gemini AI", "Tailwind CSS"],
-    live: "https://smart-space-ai-powered-interior-des-indol.vercel.app/",
-    github:
-      "https://github.com/Jadav-Ruthwik/SmartSpace-AI-Powered-Interior-Design-Platform-.git",
     featured: true,
   },
 
   {
-    id: 7,
+    id: 10,
     title: "SmartSpace",
     subtitle: "AI Interior Design Platform",
     description:
@@ -118,7 +166,7 @@ export const projects = [
   },
 
   {
-    id: 8,
+    id: 11,
     title: "StudySync",
     subtitle: "AI Study Planner",
     description:
@@ -129,7 +177,7 @@ export const projects = [
   },
 
   {
-    id: 9,
+    id: 12,
     title: "Dynamic Desktop Wallpaper",
     subtitle: "Smart Productivity Tool",
     description:
@@ -140,7 +188,7 @@ export const projects = [
   },
 
   {
-    id: 10,
+    id: 13,
     title: "WasteZero",
     subtitle: "Smart Waste Management Platform",
     description:
@@ -153,7 +201,7 @@ export const projects = [
   },
 
   {
-    id: 11,
+    id: 14,
     title: "Restaurant Ordering Website",
     subtitle: "Modern Restaurant Platform",
     description:
@@ -165,7 +213,7 @@ export const projects = [
   },
 
   {
-    id: 12,
+    id: 15,
     title: "PalleSiri Dairy Farm",
     subtitle: "Business Website",
     description:
